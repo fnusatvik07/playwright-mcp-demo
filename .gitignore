@@ -1,0 +1,8 @@
+.claude/
+.playwright-mcp/
+*.db
+__pycache__/
+*.pyc
+excalidraw.log
+form.md
+macbook-results.md
